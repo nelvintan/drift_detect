@@ -8,6 +8,6 @@
 
 ### Results and precise instructions to obtain them
 
-- Experimental results: See Section III and Section V of the paper.
+- Experimental results: See the paper.
 - To run the experiments, open the python notebook 'experiments_all.ipynb'.
 - The code blocks in the python notebook has to be run sequentially to produce the experimental results.
